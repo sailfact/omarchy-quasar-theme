@@ -1,0 +1,29 @@
+# Quasar — terminal / desktop theme palette
+# Source: tokens/colors.css
+
+accent = "#f080a0"
+cursor = "#f080a0"
+foreground = "#e8e8f0"
+background = "#0e0e14"
+selection_foreground = "#f0f0f8"
+selection_background = "#5a3444"
+
+# Normal
+color0 = "#0e0e14"
+color1 = "#f080a0"
+color2 = "#74b39a"
+color3 = "#d4a259"
+color4 = "#6090c8"
+color5 = "#a86d7e"
+color6 = "#6aa8b0"
+color7 = "#c6cee0"
+
+# Bright
+color8 = "#3a4460"
+color9 = "#f4a0b8"
+color10 = "#8fc7b0"
+color11 = "#e0b478"
+color12 = "#84acdc"
+color13 = "#c98ba0"
+color14 = "#8cc5cc"
+color15 = "#f8f8f8"
